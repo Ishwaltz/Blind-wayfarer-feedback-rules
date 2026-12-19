@@ -1,0 +1,16 @@
+{
+  "bootstrap_seed": 20261212,
+  "bootstrap_samples": 20000,
+  "cluster_unit": "source_layout",
+  "jointly_completed_pairs": 996,
+  "mean_paired_path_change_m": -0.03524096385542161,
+  "mean_paired_path_change_95_percent_ci_m": [
+    -0.3787688253012047,
+    0.34463855421686673
+  ],
+  "mean_paired_simulated_time_change_s": -0.004930834448906726,
+  "mean_paired_simulated_time_change_95_percent_ci_s": [
+    -0.06214970995091476,
+    0.056526104417670704
+  ]
+}

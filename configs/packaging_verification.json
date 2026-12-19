@@ -1,0 +1,35 @@
+{
+  "python": "3.12.3",
+  "os": "Linux",
+  "cpu": "AMD Ryzen 7 7435HS",
+  "run_from_outside_repository": true,
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "seconds": 0.3657320089987479
+    },
+    {
+      "command": [
+        "python",
+        "run_experiment.py",
+        "--quick"
+      ],
+      "returncode": 0,
+      "seconds": 9.484391863999917
+    },
+    {
+      "command": [
+        "python",
+        "reproduce_results.py"
+      ],
+      "returncode": 0,
+      "seconds": 2.131447768999351
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "bootstrap_seed": 20261209,
+  "bootstrap_samples": 20000,
+  "cluster_unit": "source_layout",
+  "source_layouts": 100,
+  "trials_per_layout": 1,
+  "jointly_completed_pairs": 100,
+  "mean_paired_path_change_m": 1.3484999999999991,
+  "mean_paired_path_change_95_percent_ci_m": [
+    -2.2425,
+    5.59409999999999
+  ],
+  "completion_rate_difference_percentage_points": 0.0,
+  "completion_rate_difference_95_percent_ci_percentage_points": [
+    0.0,
+    0.0
+  ]
+}

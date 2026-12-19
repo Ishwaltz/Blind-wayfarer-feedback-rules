@@ -1,0 +1,22 @@
+{
+  "horizon": 8100,
+  "metres_per_pixel": 0.05,
+  "short_progress_cycles": 12,
+  "trials": {
+    "clockwise_10_50": 1000,
+    "counterclockwise_10_50": 100,
+    "repeated_10": 1000,
+    "cyclic_30_10_10": 100,
+    "repeated_25": 1000,
+    "heading_gated_25": 1000
+  },
+  "bootstrap_replicates": 20000,
+  "bootstrap_seeds": {
+    "heading_gated_25": 20261212,
+    "repeated_25": 20261209,
+    "cyclic_30_10_10": 20261209,
+    "counterclockwise_10_50": 20261209,
+    "repeated_10": 20261209,
+    "clockwise_10_50": 20261209
+  }
+}
